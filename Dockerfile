@@ -7,7 +7,7 @@ COPY tsconfig.json ./
 COPY src ./src
 RUN npm run build && npm prune --omit=dev --ignore-scripts
 
-FROM mcr.microsoft.com/playwright:v1.64.1-noble AS runtime
+FROM mcr.microsoft.com/playwright:v1.65.1-noble AS runtime
 
 ENV NODE_ENV=production \
     PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 \
